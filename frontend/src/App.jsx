@@ -13,7 +13,7 @@ export const App = () => {
 
   return (
     <>
-      <h2>Message from backend</h2>
+      <h2 className="bg-amber-300">Message from backend</h2>
       <h6>{message}</h6>
     </>
   );
